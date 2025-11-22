@@ -7,7 +7,7 @@ from sklearn.metrics import classification_report, accuracy_score
 
 IMG_SIZE = (64, 64)
 
-MAX_PER_CLASS = 2000   # مثلاً استخدم 2000 صورة open و 2000 closed
+MAX_PER_CLASS = 2000
 
 
 def load_images_from_folder(folder, label, max_images=None):
